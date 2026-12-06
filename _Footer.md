@@ -1,0 +1,1 @@
+ProMove · [promove.appcena.com.br](https://promove.appcena.com.br) · [código](https://github.com/israelcena/painel-de-carreira) · [CHANGELOG](https://github.com/israelcena/painel-de-carreira/blob/main/CHANGELOG.md) · [MIT](https://github.com/israelcena/painel-de-carreira/blob/main/LICENSE)
